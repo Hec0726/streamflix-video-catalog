@@ -1,0 +1,38 @@
+[
+  {
+    "id": "s-001",
+    "name": "City After Dark",
+    "duration": "3 seasons",
+    "genre": "Thriller",
+    "image": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80",
+    "ratings": [5, 4, 4, 5, 5],
+    "episodes": ["e-001", "e-002", "e-003"]
+  },
+  {
+    "id": "s-002",
+    "name": "Galaxy Harbor",
+    "duration": "2 seasons",
+    "genre": "Science Fiction",
+    "image": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=80",
+    "ratings": [4, 5, 5, 4, 5],
+    "episodes": ["e-004", "e-005", "e-006"]
+  },
+  {
+    "id": "s-003",
+    "name": "The Campus List",
+    "duration": "4 seasons",
+    "genre": "Comedy",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80",
+    "ratings": [4, 4, 3, 5, 4],
+    "episodes": ["e-007", "e-008", "e-009"]
+  },
+  {
+    "id": "s-004",
+    "name": "North Valley",
+    "duration": "1 season",
+    "genre": "Drama",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
+    "ratings": [5, 5, 4, 4, 5],
+    "episodes": ["e-010", "e-011", "e-012"]
+  }
+]

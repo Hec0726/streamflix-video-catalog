@@ -1,0 +1,23 @@
+{
+  "name": "streamflix-video-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://Hec0726.github.io/streamflix-video-catalog/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "gh-pages": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {}
+}

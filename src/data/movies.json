@@ -1,0 +1,50 @@
+[
+  {
+    "id": "m-001",
+    "name": "Neon Skyline",
+    "duration": "1h 58m",
+    "genre": "Science Fiction",
+    "image": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=900&q=80",
+    "ratings": [5, 4, 5, 4, 5]
+  },
+  {
+    "id": "m-002",
+    "name": "Midnight Case",
+    "duration": "2h 06m",
+    "genre": "Thriller",
+    "image": "https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=900&q=80",
+    "ratings": [4, 4, 5, 3, 4]
+  },
+  {
+    "id": "m-003",
+    "name": "Ocean Hearts",
+    "duration": "1h 44m",
+    "genre": "Drama",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "ratings": [5, 5, 4, 5, 4]
+  },
+  {
+    "id": "m-004",
+    "name": "Last Quest",
+    "duration": "2h 18m",
+    "genre": "Adventure",
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=900&q=80",
+    "ratings": [4, 5, 4, 4, 5]
+  },
+  {
+    "id": "m-005",
+    "name": "Laugh Track",
+    "duration": "1h 35m",
+    "genre": "Comedy",
+    "image": "https://images.unsplash.com/photo-1527224538127-2104bb71c51b?auto=format&fit=crop&w=900&q=80",
+    "ratings": [3, 4, 4, 5, 4]
+  },
+  {
+    "id": "m-006",
+    "name": "Hidden Signal",
+    "duration": "1h 52m",
+    "genre": "Science Fiction",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=80",
+    "ratings": [5, 4, 4, 5, 5]
+  }
+]
